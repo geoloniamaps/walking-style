@@ -10,6 +10,6 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@unvt/charites": "^2.0.0"
+    "@unvt/charites": "^2.1.16"
   }
 }
